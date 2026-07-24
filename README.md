@@ -4,6 +4,6 @@ __Conexión a Base de datos SQLServer con interfaz desktop realizada en Swing. G
 #### Ver en Youtube: https://youtu.be/35aSh11Ig4A
 
 ## Autor: ✒️
-* [Alejandro G. Vera](https://linkedin.com/in/alejandro-gonzalo-vera/)
+* [Alejandro G. Vera](https://elrinconsecretodelhacker.blogspot.com/)
 <br/></br>
 # Enjoy!
